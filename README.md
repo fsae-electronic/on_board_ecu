@@ -1,5 +1,7 @@
 # TMS570 On-Board ECU
 
+Parte del proyecto [Formula SAE Electric ECU](https://fsae-electronic.github.io/fsae-ecu/) del ITBA. En el sitio estan las placas, los videos y los resultados de los ensayos.
+
 Firmware para la ECU on-board basada en TI TMS570LS1224. El proyecto recibe y transmite CAN, actualiza un dashboard en la Valuation Board, lee botones GIO y usa UART por XDS110 para trazas.
 
 El punto de entrada activo es [source/sys_main.cpp](source/sys_main.cpp).
